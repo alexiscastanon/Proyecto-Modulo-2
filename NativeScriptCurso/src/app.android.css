@@ -1,0 +1,4 @@
+/* Sobrecarga exclusiva de Android */
+.drawer-header { padding-top: 32; }
+.recipe-card { elevation: 3; }
+.action-bar { android-elevation: 4; }

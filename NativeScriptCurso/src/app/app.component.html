@@ -1,0 +1,22 @@
+<RadSideDrawer [drawerTransition]=" 'PushTransition' ">
+  <GridLayout tkDrawerContent rows="auto, *" class="drawer">
+    <StackLayout row="0" class="drawer-header">
+      <Image src="~/../App_Resources/Images/ic_recetas.png" width="64" height="64"></Image>
+      <Label text="RECETARIO" class="drawer-title"></Label>
+      <Label text="Menú principal" class="drawer-subtitle"></Label>
+    </StackLayout>
+    <StackLayout row="1" class="drawer-links">
+      <GridLayout columns="42, *" class="drawer-item" (tap)="abrirInicio()">
+        <Label col="0" text="⌂" class="drawer-symbol"></Label>
+        <Label col="1" text="Inicio" class="drawer-label"></Label>
+      </GridLayout>
+      <GridLayout columns="42, *" class="drawer-item selected" (tap)="abrirRecetas()">
+        <Label col="0" text="🍲" class="drawer-symbol"></Label>
+        <Label col="1" text="Recetas" class="drawer-label"></Label>
+      </GridLayout>
+    </StackLayout>
+  </GridLayout>
+  <Frame tkMainContent>
+    <page-router-outlet></page-router-outlet>
+  </Frame>
+</RadSideDrawer>

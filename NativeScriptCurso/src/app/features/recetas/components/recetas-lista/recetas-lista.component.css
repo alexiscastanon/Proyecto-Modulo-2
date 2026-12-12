@@ -1,0 +1,20 @@
+.page-content { background-color: #fffaf5; }
+.hero-block { padding: 12 16 4 16; }
+.hero-image { border-radius: 16; }
+.page-title { font-size: 22; font-weight: bold; color: #39281f; margin-top: 10; }
+.platform-message { color: #9a6545; font-size: 12; margin-top: 3; }
+.search-block { padding: 8 16 10 16; }
+.search-input { background-color: #ffffff; border-width: 1; border-color: #e6d7ca; border-radius: 10; padding: 9; }
+.validation-message { color: #b3261e; font-size: 11; margin-top: 4; }
+.helper-text { color: #8a776b; font-size: 11; margin-top: 5; }
+.refresh-area { background-color: #fffaf5; }
+.recipe-list { background-color: #fffaf5; }
+.recipe-row { padding: 5 12; }
+.recipe-card { background-color: #ffffff; border-radius: 13; padding: 12; border-width: 1; border-color: #f0e5dc; }
+.recipe-info { flex-grow: 1; }
+.recipe-name { color: #35251d; font-size: 16; font-weight: bold; }
+.recipe-category { color: #a66b45; font-size: 12; margin-top: 4; }
+.recipe-hint { color: #9a8b81; font-size: 10; margin-top: 4; }
+.recipe-actions { width: 112; }
+.favorite-icon { color: #d58a35; font-size: 28; text-align: center; }
+.category-button { font-size: 10; color: #ffffff; background-color: #8f5637; border-radius: 8; padding: 4 7; margin-top: 4; }

@@ -1,0 +1,14 @@
+@import '@nativescript/theme/css/core.css';
+@import '@nativescript/theme/css/default.css';
+
+Page { background-color: #f1f5f9; color: #0f172a; }
+.action-bar { background-color: #0f766e; color: white; }
+.drawer { background-color: #ffffff; }
+.drawer-header { padding: 28 18 22; background-color: #0f766e; }
+.drawer-title { color: white; font-size: 20; font-weight: bold; margin-top: 10; }
+.drawer-subtitle { color: #ccfbf1; font-size: 12; }
+.drawer-links { padding-top: 12; }
+.drawer-item { padding: 14 18; }
+.drawer-item.selected { background-color: #ccfbf1; }
+.drawer-symbol { font-size: 21; color: #0f766e; }
+.drawer-label { font-size: 16; color: #0f172a; }

@@ -1,0 +1,4 @@
+/* Sobrecarga exclusiva de iOS */
+.drawer-header { padding-top: 44; }
+.recipe-card { border-width: 1; border-color: #e2e8f0; }
+.action-bar { border-bottom-width: 0; }

@@ -1,0 +1,8 @@
+.detail-page { padding: 18; background-color: #fffaf5; }
+.detail-image { border-radius: 16; }
+.detail-title { font-size: 25; font-weight: bold; color: #39281f; margin-top: 16; }
+.detail-meta { color: #a66b45; font-size: 13; margin-top: 5; }
+.detail-description { color: #6d5a4e; font-size: 14; margin-top: 16; }
+.section-title { color: #39281f; font-size: 18; font-weight: bold; margin-top: 22; margin-bottom: 8; }
+.ingredient { color: #5b493e; font-size: 14; padding: 5 0; }
+.back-button { background-color: #8f5637; color: white; border-radius: 10; margin-top: 20; }
