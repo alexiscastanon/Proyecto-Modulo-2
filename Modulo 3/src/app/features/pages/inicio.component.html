@@ -1,0 +1,12 @@
+<ActionBar title="Inicio"></ActionBar>
+<ScrollView><StackLayout class="page">
+  <Label class="heading" [text]="'¡Hola, ' + nombre + '!' "></Label>
+  <Label class="muted" text="Tu lista de recetas para leer ahora se actualiza desde Redux."></Label>
+  <Label class="section-title" text="Leer ahora"></Label>
+  <StackLayout *ngFor="let receta of (elementos$ | async)" class="recipe-card">
+    <Label class="recipe-title" [text]="receta.nombre"></Label>
+    <Label class="muted" [text]="receta.categoria + ' · ' + receta.tiempo"></Label>
+    <Button class="secondary-button" text="Quitar de la lista" (tap)="quitar(receta.id)"></Button>
+  </StackLayout>
+  <Label *ngIf="(elementos$ | async)?.length === 0" class="empty" text="Todavía no agregas recetas. Entra a Favoritos y pulsa Leer ahora."></Label>
+</StackLayout></ScrollView>

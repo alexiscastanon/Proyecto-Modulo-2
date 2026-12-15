@@ -1,0 +1,9 @@
+<ActionBar title="Settings"></ActionBar>
+<ScrollView><StackLayout class="page">
+  <Label class="heading" text="Configuración de usuario"></Label>
+  <Label class="muted" text="Este nombre se conserva aunque cierres la aplicación, mediante ApplicationSettings."></Label>
+  <Label class="field-label" text="Nombre de usuario"></Label>
+  <TextField hint="Escribe tu nombre" [(ngModel)]="nombre"></TextField>
+  <Button class="primary-button" text="Guardar nombre" (tap)="guardar()"></Button>
+  <Label class="success" [text]="mensaje"></Label>
+</StackLayout></ScrollView>

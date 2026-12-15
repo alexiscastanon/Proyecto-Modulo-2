@@ -1,0 +1,13 @@
+<ActionBar title="Favoritos"></ActionBar>
+<ScrollView><StackLayout class="page">
+  <Label class="heading" text="Mis recetas favoritas"></Label>
+  <StackLayout *ngFor="let receta of (favoritos$ | async)" class="recipe-card">
+    <Label class="recipe-title" [text]="receta.nombre"></Label>
+    <Label class="muted" [text]="receta.categoria + ' · ' + receta.tiempo"></Label>
+    <GridLayout columns="*, *" class="button-row">
+      <Button col="0" class="primary-button" text="Leer ahora" (tap)="leerAhora(receta)"></Button>
+      <Button col="1" class="secondary-button" text="Quitar" (tap)="quitar(receta)"></Button>
+    </GridLayout>
+  </StackLayout>
+  <Label *ngIf="(favoritos$ | async)?.length === 0" class="empty" text="Aún no tienes favoritos. Agrégalos desde Buscar recetas."></Label>
+</StackLayout></ScrollView>

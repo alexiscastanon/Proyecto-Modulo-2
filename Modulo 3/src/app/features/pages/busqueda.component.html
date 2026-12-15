@@ -1,0 +1,19 @@
+<ActionBar title="Buscar recetas"></ActionBar>
+<ScrollView><StackLayout class="page">
+  <Label class="heading" text="Encuentra tu próxima receta"></Label>
+  <GridLayout columns="*, auto" class="search-row">
+    <TextField col="0" hint="Buscar por nombre o categoría" [(ngModel)]="texto" returnKeyType="search" (returnPress)="buscar()"></TextField>
+    <Button col="1" class="primary-button" text="Buscar" (tap)="buscar()"></Button>
+  </GridLayout>
+  <ActivityIndicator [busy]="cargando"></ActivityIndicator>
+  <Label *ngIf="error" class="error" [text]="error"></Label>
+  <StackLayout *ngFor="let receta of recetas" class="recipe-card">
+    <GridLayout columns="*, auto">
+      <Label col="0" class="recipe-title" [text]="receta.nombre"></Label>
+      <Label col="1" class="favorite" [text]="esFavorita(receta.id) ? '♥' : '♡'" (tap)="alternar(receta)"></Label>
+    </GridLayout>
+    <Label class="muted" [text]="receta.categoria + ' · ' + receta.tiempo"></Label>
+    <Label textWrap="true" [text]="receta.descripcion"></Label>
+  </StackLayout>
+  <Label *ngIf="!cargando && !error && recetas.length === 0" class="empty" text="No se encontraron recetas."></Label>
+</StackLayout></ScrollView>

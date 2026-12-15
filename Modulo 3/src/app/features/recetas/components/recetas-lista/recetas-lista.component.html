@@ -1,0 +1,39 @@
+<ActionBar title="Recetario" class="action-bar">
+  <NavigationButton text="Menú" android.position="left"></NavigationButton>
+</ActionBar>
+<GridLayout rows="auto, auto, *" class="page-content">
+  <StackLayout row="0" class="hero-block">
+    <Image src="~/assets/pasta-hero.png" height="150" stretch="aspectFill" class="hero-image"></Image>
+    <Label text="Encuentra tu próxima receta" class="page-title"></Label>
+    <Label [text]="mensajePlataforma" class="platform-message"></Label>
+  </StackLayout>
+
+  <StackLayout row="1" class="search-block">
+    <TextField hint="Buscar por nombre o categoría..." [(ngModel)]="termino" name="termino"
+      appTextoMinimo="2" #campoBusqueda="ngModel" class="search-input"></TextField>
+    <Label *ngIf="campoBusqueda.invalid && campoBusqueda.dirty"
+      text="Escribe al menos 2 caracteres para una búsqueda más precisa." class="validation-message"></Label>
+    <Label [text]="recetasFiltradas.length + ' recetas encontradas · Desliza hacia abajo para actualizar'" class="helper-text"></Label>
+  </StackLayout>
+
+  <PullToRefresh row="2" (refresh)="actualizarLista($event)" class="refresh-area">
+    <ListView [items]="recetasFiltradas" (itemTap)="verDetalle($event)" separatorColor="#eadfd4" class="recipe-list">
+      <ng-template let-item="item">
+        <GridLayout rows="auto" class="recipe-row">
+          <FlexboxLayout flexDirection="row" alignItems="center" justifyContent="space-between" class="recipe-card">
+            <FlexboxLayout flexDirection="column" class="recipe-info">
+              <Label [text]="item.nombre" class="recipe-name"></Label>
+              <Label [text]="item.categoria + ' · ' + item.tiempo" class="recipe-category"></Label>
+              <Label text="Toca para ver ingredientes" class="recipe-hint"></Label>
+            </FlexboxLayout>
+            <FlexboxLayout flexDirection="column" alignItems="center" class="recipe-actions">
+              <Label [text]="item.favorita ? '★' : '☆'" class="favorite-icon"
+                (doubleTap)="animarFavorito($event, item)" (longPress)="marcarFavorita(item)"></Label>
+              <Button text="⋮ Categoría" class="category-button" (tap)="cambiarCategoria(item)"></Button>
+            </FlexboxLayout>
+          </FlexboxLayout>
+        </GridLayout>
+      </ng-template>
+    </ListView>
+  </PullToRefresh>
+</GridLayout>

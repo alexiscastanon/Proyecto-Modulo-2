@@ -1,0 +1,18 @@
+<ActionBar title="Detalle de receta" class="action-bar">
+  <NavigationButton text="Atrás" (tap)="volver()"></NavigationButton>
+</ActionBar>
+<ScrollView>
+  <StackLayout class="detail-page" *ngIf="receta">
+    <Image src="~/assets/pasta-hero.png" height="220" stretch="aspectFill" class="detail-image"></Image>
+    <Label [text]="receta.nombre" class="detail-title"></Label>
+    <Label [text]="receta.categoria + ' · ' + receta.tiempo" class="detail-meta"></Label>
+    <Label [text]="receta.descripcion" textWrap="true" class="detail-description"></Label>
+    <Label text="Ingredientes" class="section-title"></Label>
+    <Label *ngFor="let ingrediente of receta.ingredientes" [text]="'• ' + ingrediente" class="ingredient"></Label>
+    <Button text="Volver al listado" (tap)="volver()" class="back-button"></Button>
+  </StackLayout>
+  <StackLayout *ngIf="!receta" class="detail-page">
+    <Label text="No se encontró la receta solicitada."></Label>
+    <Button text="Volver" (tap)="volver()"></Button>
+  </StackLayout>
+</ScrollView>

@@ -1,0 +1,15 @@
+.page { padding: 18; background-color: #f7f5f1; }
+.heading { font-size: 24; font-weight: bold; color: #263238; margin-bottom: 8; }
+.section-title { font-size: 19; font-weight: bold; margin-top: 20; margin-bottom: 8; color: #37474f; }
+.muted { color: #718096; font-size: 13; margin-bottom: 8; }
+.recipe-card { background-color: white; border-radius: 12; padding: 14; margin-top: 10; }
+.recipe-title { font-size: 17; font-weight: bold; color: #263238; }
+.favorite { font-size: 28; color: #d84343; padding: 0 8; }
+.search-row { background-color: white; border-radius: 10; padding: 5; margin-top: 12; margin-bottom: 10; }
+.primary-button { background-color: #d97736; color: white; border-radius: 8; margin: 6 0; }
+.secondary-button { background-color: #e8e2da; color: #493b32; border-radius: 8; margin: 6 0; }
+.button-row { margin-top: 8; }
+.empty { color: #718096; text-align: center; margin-top: 28; }
+.error { color: #b42318; margin: 10 0; }
+.field-label { font-weight: bold; margin-top: 22; }
+.success { color: #247a45; margin-top: 12; }

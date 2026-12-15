@@ -1,0 +1,16 @@
+<RadSideDrawer>
+  <GridLayout tkDrawerContent rows="auto, *" class="drawer">
+    <StackLayout row="0" class="drawer-header">
+      <Image src="~/../App_Resources/Images/ic_recetas.png" width="64" height="64"></Image>
+      <Label text="RECETARIO CONNECT" class="drawer-title"></Label>
+      <Label text="Express · Ngrok · Redux" class="drawer-subtitle"></Label>
+    </StackLayout>
+    <ScrollView row="1"><StackLayout class="drawer-links">
+      <Label class="drawer-item" text="⌂  Inicio" (tap)="navegar('/inicio')"></Label>
+      <Label class="drawer-item" text="⌕  Buscar recetas" (tap)="navegar('/recetas')"></Label>
+      <Label class="drawer-item" text="♥  Favoritos" (tap)="navegar('/favoritos')"></Label>
+      <Label class="drawer-item" text="⚙  Settings" (tap)="navegar('/settings')"></Label>
+    </StackLayout></ScrollView>
+  </GridLayout>
+  <Frame tkMainContent><page-router-outlet></page-router-outlet></Frame>
+</RadSideDrawer>
